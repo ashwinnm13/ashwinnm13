@@ -1,22 +1,22 @@
-<!--
-  ¦¦¦¦¦¦+ ¦¦¦¦¦¦+  ¦¦¦¦¦¦+ ¦¦¦¦¦¦¦+¦¦+¦¦+     ¦¦¦¦¦¦¦+
-  ¦¦+--¦¦+¦¦+--¦¦+¦¦+---¦¦+¦¦+----+¦¦¦¦¦¦     ¦¦+----+
-  ¦¦¦¦¦¦++¦¦¦¦¦¦++¦¦¦   ¦¦¦¦¦¦¦¦+  ¦¦¦¦¦¦     ¦¦¦¦¦+
-  ¦¦+---+ ¦¦+--¦¦+¦¦¦   ¦¦¦¦¦+--+  ¦¦¦¦¦¦     ¦¦+--+
-  ¦¦¦     ¦¦¦  ¦¦¦+¦¦¦¦¦¦++¦¦¦     ¦¦¦¦¦¦¦¦¦¦+¦¦¦¦¦¦¦+
-  +-+     +-+  +-+ +-----+ +-+     +-++------++------+
+ï»¿<!--
+  â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ•— â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ•—  â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ•— â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ•—â–ˆâ–ˆâ•—â–ˆâ–ˆâ•—     â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ•—
+  â–ˆâ–ˆâ•”â•â•â–ˆâ–ˆâ•—â–ˆâ–ˆâ•”â•â•â–ˆâ–ˆâ•—â–ˆâ–ˆâ•”â•â•â•â–ˆâ–ˆâ•—â–ˆâ–ˆâ•”â•â•â•â•â•â–ˆâ–ˆâ•‘â–ˆâ–ˆâ•‘     â–ˆâ–ˆâ•”â•â•â•â•â•
+  â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ•”â•â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ•”â•â–ˆâ–ˆâ•‘   â–ˆâ–ˆâ•‘â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ•—  â–ˆâ–ˆâ•‘â–ˆâ–ˆâ•‘     â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ•—
+  â–ˆâ–ˆâ•”â•â•â•â• â–ˆâ–ˆâ•”â•â•â–ˆâ–ˆâ•—â–ˆâ–ˆâ•‘   â–ˆâ–ˆâ•‘â–ˆâ–ˆâ•”â•â•â•  â–ˆâ–ˆâ•‘â–ˆâ–ˆâ•‘     â–ˆâ–ˆâ•”â•â•â•
+  â–ˆâ–ˆâ•‘     â–ˆâ–ˆâ•‘  â–ˆâ–ˆâ•‘â•šâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ•”â•â–ˆâ–ˆâ•‘     â–ˆâ–ˆâ•‘â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ•—â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ•—
+  â•šâ•â•     â•šâ•â•  â•šâ•â• â•šâ•â•â•â•â•â• â•šâ•â•     â•šâ•â•â•šâ•â•â•â•â•â•â•â•šâ•â•â•â•â•â•â•
   GitHub: https://github.com/ashwinnm13
 -->
 
 <div align="center">
 
-<img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMHozODgwdW83NHJjN2hoMHlvMTk2Nm9od2JuaDJzY2Z6OWo1YjNpMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Bg0mdxmTVzjWZHtGat/giphy.gif" width="600" alt="AI Neural Network Banner"/>
+![AI Neural Network Banner](https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMHozODgwdW83NHJjN2hoMHlvMTk2Nm9od2JuaDJzY2Z6OWo1YjNpMSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/Bg0mdxmTVzjWZHtGat/giphy.gif)
 
 <br/>
 
-# Hi ?? I'm Ashwinn M
+# Hi, I'm Ashwinn M
 
-### AI/ML Engineer • Agentic AI • LLM Applications • RAG Systems
+### AI/ML Engineer | Agentic AI | LLM Applications | RAG Systems
 
 <br/>
 
@@ -37,15 +37,15 @@ I am an aspiring AI/ML Engineer with hands-on experience building end-to-end AI 
 
 <img src="assets/divider.svg" width="100%" height="4"/>
 
-## ?? About Me
+## About Me
 
-- ?? **AI/ML Engineer** passionate about building production-ready AI systems
-- ?? Deeply interested in **Agentic AI** and **LLM applications**
-- ?? Strong interest in **Healthcare AI** and clinical decision-support systems
-- ?? Enjoy **backend engineering** and developing scalable architectures
-- ?? **Continuous learner**, actively expanding knowledge in modern ML frameworks
+- **AI/ML Engineer** passionate about building production-ready AI systems
+- Deeply interested in **Agentic AI** and **LLM applications**
+- Strong interest in **Healthcare AI** and clinical decision-support systems
+- Enjoy **backend engineering** and developing scalable architectures
+- **Continuous learner**, actively expanding knowledge in modern ML frameworks
 
-## ?? Current Focus
+## Current Focus
 
 - **Deep Learning-based Automatic Modulation Recognition**
 - **Foundation Model Engineering**
@@ -54,7 +54,7 @@ I am an aspiring AI/ML Engineer with hands-on experience building end-to-end AI 
 
 <img src="assets/divider.svg" width="100%" height="4"/>
 
-## ? Tech Stack
+## Tech Stack
 
 **Programming Languages**<br/>
 [![My Skills](https://skillicons.dev/icons?i=python,cpp,java,c&theme=dark)](https://skillicons.dev) <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
@@ -85,7 +85,7 @@ I am an aspiring AI/ML Engineer with hands-on experience building end-to-end AI 
 
 <img src="assets/divider.svg" width="100%" height="4"/>
 
-## ?? Featured Projects
+## Featured Projects
 
 <table width="100%">
 <tr>
@@ -93,7 +93,7 @@ I am an aspiring AI/ML Engineer with hands-on experience building end-to-end AI 
 <!-- PROJECT 1: MedGuide AI -->
 <td width="33%" valign="top">
 <div align="center">
-<h3>?? MedGuide AI</h3>
+<h3>MedGuide AI</h3>
 <i>Multi-Agent Clinical Guideline Assistant</i>
 </div>
 <br/>
@@ -107,7 +107,7 @@ An evidence-based clinical question answering system using CDC guidelines with h
 <!-- PROJECT 2: ResQPath -->
 <td width="33%" valign="top">
 <div align="center">
-<h3>?? ResQPath</h3>
+<h3>ResQPath</h3>
 <i>AI-powered Emergency Dispatch Platform</i>
 </div>
 <br/>
@@ -122,7 +122,7 @@ Geospatial ambulance allocation and ETA prediction system with real-time trackin
 <!-- PROJECT 3: RouteFlux -->
 <td width="33%" valign="top">
 <div align="center">
-<h3>??? RouteFlux</h3>
+<h3>RouteFlux</h3>
 <i>RL-based Multi-Hop Network Routing</i>
 </div>
 <br/>
@@ -139,9 +139,9 @@ Adaptive route selection under changing network conditions using Q-Learning, fea
 
 <img src="assets/divider.svg" width="100%" height="4"/>
 
-## ?? Professional Experience
+## Professional Experience
 
-**Embedded System Intern — HumiView** *(June 2026 – July 2026)*
+**Embedded System Intern â€” HumiView** *(June 2026 â€“ July 2026)*
 - Developed an end-to-end **IoT-based environmental monitoring system** utilizing an **ESP32-C3** and SHT85 sensors.
 - Built a cross-platform **Flutter** mobile application for real-time data visualization.
 - Integrated the hardware with a **Spring Boot** backend to enable reliable, real-time sensor data acquisition and synchronization.
@@ -152,21 +152,21 @@ Adaptive route selection under changing network conditions using Q-Learning, fea
 <tr>
 <td width="50%" valign="top">
 
-## ?? Achievements
+## Achievements
 
-- **Finalist** — Intellecthon'25 National Hackathon
-- **Second Place** — Algo Odyssey (JIGYASA'26)
+- **Finalist** â€” Intellecthon'25 National Hackathon
+- **Second Place** â€” Algo Odyssey (JIGYASA'26)
 
 </td>
 <td width="50%" valign="top">
 
-## ?? Certifications
+## Certifications
 
-- **Machine Learning Specialization** — *Andrew Ng*
-- **Building with Claude API** — *Anthropic*
-- **Model Context Protocol** — *Anthropic*
+- **Machine Learning Specialization** â€” *Andrew Ng*
+- **Building with Claude API** â€” *Anthropic*
+- **Model Context Protocol** â€” *Anthropic*
 - **Honours Diploma in Java Full Stack**
-- **Generative AI Workshop** — *NIT Puducherry*
+- **Generative AI Workshop** â€” *NIT Puducherry*
 
 </td>
 </tr>
@@ -174,69 +174,7 @@ Adaptive route selection under changing network conditions using Q-Learning, fea
 
 <img src="assets/divider.svg" width="100%" height="4"/>
 
-## ?? GitHub Analytics
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=ashwinnm13&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6366f1&icon_color=8b5cf6&text_color=c9d1d9&rank_icon=github" width="49%" alt="GitHub Stats"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ashwinnm13&theme=tokyonight&hide_border=true&background=0d1117&ring=6366f1&fire=8b5cf6&currStreakLabel=a855f7" width="49%" alt="GitHub Streak"/>
-<br/><br/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashwinnm13&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=6366f1&text_color=c9d1d9&langs_count=8" width="42%" alt="Top Languages"/>
-<br/><br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ashwinnm13&bg_color=0d1117&color=6366f1&line=8b5cf6&point=a855f7&area=true&hide_border=true" width="95%" alt="Activity Graph"/>
-<br/><br/>
-<img src="https://github-profile-trophy.vercel.app/?username=ashwinnm13&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" width="95%" alt="GitHub Trophies"/>
-</div>
-
-<img src="assets/divider.svg" width="100%" height="4"/>
-
-## ?? Contribution Activity
-
-<div align="center">
-
-<!--
-  SNAKE ANIMATION SETUP:
-  To enable the contribution snake:
-  1. Create .github/workflows/snake.yml in this repository
-  2. Paste the workflow below:
-
-  name: Generate Snake
-  on:
-    schedule:
-      - cron: "0 0 * * *"
-    workflow_dispatch:
-  jobs:
-    build:
-      runs-on: ubuntu-latest
-      steps:
-        - uses: actions/checkout@v3
-        - uses: Platane/snk@v3
-          with:
-            github_user_name: ashwinnm13
-            outputs: |
-              dist/github-contribution-grid-snake.svg
-              dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-        - uses: crazy-max/ghaction-github-pages@v3
-          with:
-            target_branch: output
-            build_dir: dist
-          env:
-            GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-  3. Run the workflow manually once from the Actions tab.
-  4. The snake will then update daily.
--->
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ashwinnm13/ashwinnm13/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ashwinnm13/ashwinnm13/output/github-contribution-grid-snake.svg"/>
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/ashwinnm13/ashwinnm13/output/github-contribution-grid-snake-dark.svg" width="90%"/>
-</picture>
-
-</div>
-
-<img src="assets/divider.svg" width="100%" height="4"/>
-
-## ?? Connect With Me
+## Connect With Me
 
 <div align="center">
 
@@ -247,5 +185,5 @@ Adaptive route selection under changing network conditions using Q-Learning, fea
 [![Email](https://img.shields.io/badge/Email-Reach%20Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117)](mailto:ashwinnmuthu13@gmail.com)
 
 <br/><br/>
-<i>"The measure of intelligence is the ability to change." — Albert Einstein</i>
+<i>"The measure of intelligence is the ability to change." â€” Albert Einstein</i>
 </div>
