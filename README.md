@@ -72,7 +72,7 @@
     "Research-backed implementation",
     "Backend & system design"
   ],
-  "currently"  : "Exploring the boundaries of autonomous AI",
+  "currently"  : "Exploring autonomous AI with a deep focus on Deep Learning",
   "learning"   : "Always — that is non-negotiable"
 }
 ```
@@ -496,3 +496,4 @@ A dynamic traffic routing engine that intelligently adapts path suggestions base
 <br/><br/>
 
 </div>
+
